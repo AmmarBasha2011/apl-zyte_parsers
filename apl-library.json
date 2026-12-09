@@ -1,20 +1,20 @@
 {
-  "name": "zyte_parsers",
-  "package": "zyte-parsers",
-  "version": "1.0.0",
-  "title": "مكتبة zyte_parsers — مكتبة zyte_parsers للغة APL للغة APL",
-  "description": "مكتبة zyte_parsers للغة APL. كلمات عربية للغة APL تلف حزمة zyte_parsers.",
-  "entry": "zyte_parsers_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "zyte-parsers"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "zyte_parsers"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-zyte_parsers"
+ "name": "zyte_parsers",
+ "package": "zyte-parsers",
+ "version": "1.0.0",
+ "title": "مكتبة zyte_parsers للغة APL",
+ "description": "مكتبة zyte_parsers للغة APL. كلمات عربية للغة APL تلف حزمة zyte_parsers.",
+ "entry": "zyte_parsers_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "zyte-parsers"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "zyte_parsers"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-zyte_parsers"
 }
