@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة zyte_parsers للغة APL
 
 مكتبة zyte_parsers للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `zyte_parsers`.
